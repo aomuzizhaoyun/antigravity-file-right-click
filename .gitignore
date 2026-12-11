@@ -1,0 +1,5 @@
+*.asar
+*.asar.*
+node_modules/
+.env*
+*.log
